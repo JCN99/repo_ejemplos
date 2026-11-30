@@ -1,12 +1,12 @@
 // Solución ejercicio 1
 // Apartado A
-// for (let i = 0; i <= 10; i++) {
-//   console.log("7 x " + i + " = " + 7 * i);
-// }
+for (let i = 0; i <= 10; i++) {
+  console.log("7 x " + i + " = " + 7 * i);
+}
 // Apartado B
-// for (let i = 3; i <= 9; i++) {
-//   console.log("3 x " + i + " = " + 3 * i);
-// }
+for (let i = 3; i <= 9; i++) {
+  console.log("3 x " + i + " = " + 3 * i);
+}
 // Solución ejercicio 2
 // Apartado A
 let edades = [15, 22, 16, 45, 12, 33, 19, 58, 27, 7];
