@@ -2,9 +2,11 @@ function saludar() {
   console.log("Hola, buenos días");
 }
 
-function saludar2() {
-  console.log("Esto es otro saludo");
+function saludar2(nombre) {
+  console.log("Esto es otro saludo " + nombre);
 }
+
+saludar2("Jorge");
 
 function sumar(a, b) {
   return a + b;
@@ -31,6 +33,15 @@ console.log(esPar(97));
 
 // Crear una función que devuelva el nº de vocales de una cadena
 
-function comprobarVocales(cadena) {
-    
+function comprobarAes(cadena) {
+  let resultado = 0;
+  for (let i = 0; i < cadena.length; i++) {
+    if (cadena.charAt(i) === "a" || cadena.charAt(i) === "A") {
+      resultado++;
+    }
+  }
+  return resultado;
 }
+
+let p = "ala";
+console.log(comprobarAes(p));
